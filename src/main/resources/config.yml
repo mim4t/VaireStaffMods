@@ -1,0 +1,75 @@
+
+
+mods:
+  - xray
+  - noclip
+  - bunnyhop
+  - nametags
+
+
+permission:
+  mods:
+    xray: vaire.mod.xray
+    noclip: vaire.mod.noclip
+    bunnyhop: vaire.mod.bunnyhop
+    nametags: vaire.mod.nametags
+
+  auto: vaire.auto
+
+  check: vaire.check
+
+  toggle: vaire.toggle
+
+  force: vaire.force
+
+  notify: vaire.notify
+
+  command: vaire.command
+
+
+messages:
+  auto: 'You have enabled &2{0} &fstaff mods'
+
+  permission: 'Unknown command. Type "/help" for help.'
+
+  check:
+    success: '&2{0} &fcurrently has &2{1} &fstaff mods enabled'
+
+    mod: ' &7- &2{0}'
+
+    offline: '&cThat player is not online'
+
+    permission: '&cYou don''t have permission to do that'
+
+  toggle:
+    success: '&fThe Vaire staff mod &2{1} &fhas been {0}'
+
+    exist: '&cThat mod does not exist'
+
+    enabled: '&aenabled'
+    disabled: '&cdisabled'
+
+    modperm: '&cYou don''t have permission to use that mod'
+
+    permission: '&cYou don''t have permission to do that'
+
+  force:
+    success: 'You have forced &2{0} to {1} &2{2}'
+
+    exist: '&cThat mod does not exist'
+
+    offline: '&cThat player is not online'
+
+    enable: '&aenable'
+    disable: '&cdisable'
+
+    modperm: '&cYou don''t have permission to force that mod'
+
+    permission: '&cYou don''t have permission to do that'
+
+  notify:
+    auto: '&7[Vaire] &2{0} &fhas enabled &2{1} &fmods on login'
+
+    force: '&7[Vaire] &e{0} &fforced &2{1} &fto {2} &fthe mod &2{3}'
+
+    toggle: '&7[Vaire] &2{0} {1} &2{2}'
