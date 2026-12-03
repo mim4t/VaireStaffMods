@@ -43,6 +43,7 @@ NOTE: You have to enable the staff mods first as they are not enabled automatica
 - vaire.mod.&lt;mod&gt; -  Permission to enable each specific mod or force another player to
 
 ## Screenshots
+
 #### Mod Menu
 <img width="895" height="705" alt="image" src="https://github.com/user-attachments/assets/99c60540-00b7-4fc7-b6fc-f1feb0121d49" />
 #### Xray
