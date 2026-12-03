@@ -17,6 +17,8 @@ A simple Bukkit/Spigot plugin made to allow using staff mods for Vaire Client
 
 #### Command Aliases: vaire, vairemods, staffmods
 
+NOTE: You have to enable the staff mods first as they are not enabled automatically the first time.
+
 > SubCommands
 
 > check &lt;player&gt; - See a list of mods that a player currently has enabled
